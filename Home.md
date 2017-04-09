@@ -12,7 +12,9 @@ For now? Just for fun. Also to have a simple calculator with some RPN/RPL capaci
 * A few operators
 * Console interface
 * Variables
+* Configuration settings
 
 ## System requirements
 * Windows
 * .Net 4.5
+(Will probably work with Mono (or even .NET Core?) on all types of platform. No fancy external stuff used apart from Ninject.)
